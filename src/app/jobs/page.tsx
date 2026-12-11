@@ -1,7 +1,6 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import Link from "next/link";
 import {
   Briefcase,
   MapPin,
@@ -10,7 +9,6 @@ import {
   Upload,
   CheckCircle2,
   Sparkles,
-  ShieldCheck,
   TrendingUp,
   Search,
   XCircle,
@@ -175,12 +173,6 @@ export default function CandidateJobsPage() {
               <p className="text-xs text-muted-foreground mt-0.5">AI-Powered Recruitment Portal</p>
             </div>
           </div>
-          <Link href="/dashboard/hr">
-            <Button variant="outline" size="sm" className="gap-2">
-              <ShieldCheck className="h-4 w-4" />
-              Admin HR Portal
-            </Button>
-          </Link>
         </div>
       </header>
 
